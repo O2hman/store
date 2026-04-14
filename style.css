@@ -1,0 +1,28 @@
+.container{
+    text-align: right;
+}
+img{
+    width: 200px;
+}
+.box{
+    border: 10px solid #e5e7eb;
+    margin: 20px;
+    padding: 20px;
+}
+p{
+    font-size: 20px;
+    color: black;
+}
+.price{
+    color: rgb(83, 206, 83);
+}
+h1{
+    text-align: center;
+    color:black;
+}
+input{
+    font-size: large;
+    background-color:rgb(83, 206, 83) ;
+    padding: 10px;
+    border: none;
+}
